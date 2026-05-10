@@ -1,6 +1,9 @@
 ---
 name: json-canvas
 description: Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with .canvas files, creating visual canvases, mind maps, flowcharts, or when the user mentions Canvas files in Obsidian.
+license: MIT
+version: 0.1.0
+tags: [obsidian, canvas, knowledge-graphs, json]
 ---
 
 # JSON Canvas Skill
