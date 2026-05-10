@@ -495,3 +495,4 @@ formulas:
 - [Views](https://help.obsidian.md/bases/views)
 - [Formulas](https://help.obsidian.md/formulas)
 - [Complete Functions Reference](references/FUNCTIONS_REFERENCE.md)
+- [Formula Cookbook](references/FORMULA_COOKBOOK.md) — common formula patterns (date arithmetic, conditionals, list ops, frontmatter defaults)
