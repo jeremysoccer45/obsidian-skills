@@ -45,12 +45,16 @@ Do not copy only the inner `skills/` folder — clone the full repo so the direc
 
 OpenCode auto-discovers all `SKILL.md` files under `~/.opencode/skills/`. No changes to `opencode.json` or any config file are needed. Skills become available after restarting OpenCode.
 
-## Skills
+## Skills in this repo
 
-| Skill | Description |
-|-------|-------------|
-| [obsidian-markdown](skills/obsidian-markdown) | Create and edit [Obsidian Flavored Markdown](https://help.obsidian.md/obsidian-flavored-markdown) (`.md`) with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax |
-| [obsidian-bases](skills/obsidian-bases) | Create and edit [Obsidian Bases](https://help.obsidian.md/bases/syntax) (`.base`) with views, filters, formulas, and summaries |
-| [json-canvas](skills/json-canvas) | Create and edit [JSON Canvas](https://jsoncanvas.org/) files (`.canvas`) with nodes, edges, groups, and connections |
-| [obsidian-cli](skills/obsidian-cli) | Interact with Obsidian vaults via the [Obsidian CLI](https://help.obsidian.md/cli) including plugin and theme development |
-| [defuddle](skills/defuddle) | Extract clean markdown from web pages using [Defuddle](https://github.com/kepano/defuddle-cli), removing clutter to save tokens |
+| Skill | Purpose | Source type |
+|-------|---------|-------------|
+| [`obsidian-markdown`](skills/obsidian-markdown/SKILL.md) | Author Obsidian Flavored Markdown (`.md`) | Obsidian-flavored markdown |
+| [`obsidian-bases`](skills/obsidian-bases/SKILL.md) | Build `.base` views, filters, formulas | Obsidian Bases plugin |
+| [`json-canvas`](skills/json-canvas/SKILL.md) | Edit `.canvas` nodes, edges, groups | JSON Canvas authoring |
+| [`obsidian-cli`](skills/obsidian-cli/SKILL.md) | Drive Obsidian vaults from the CLI | Obsidian CLI commands |
+| [`defuddle`](skills/defuddle/SKILL.md) | Strip web clutter into clean markdown | Web pages → markdown |
+
+### Note on private skills
+
+This repo contains general-purpose Obsidian-vault tooling. The maintainer also keeps a separate, personal skill collection under `~/.claude/skills/` for vault-specific workflows (e.g., source ingestion from YouTube/Twitter Spaces, entity reports, weekly digest generation). Those private skills are intentionally out of scope for this public repo — they encode personal vault structure and ingest pipelines that wouldn't generalize. If you're looking for a starting point for your own vault automation, the patterns here plus the [LLM Wiki reference](references/llm-wiki-pattern.md) are the right entry points.
