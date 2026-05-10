@@ -1,0 +1,34 @@
+﻿{
+    "requirements_list":  [
+                              "P1: Backfill license/version/tags on the 5 SKILL.md files",
+                              "P2: Add per-skill smoke tests under tests/",
+                              "P3: Write CONTRIBUTING.md with skill-author + contributor guidance",
+                              "P4: Draft upstream PR for defuddle timeout handling (patch + PR body, no push)",
+                              "P5: Write generic ingest-patterns reference doc"
+                          ],
+    "mode":  "requirements-driven (round 1 leftovers)",
+    "run_id":  "improve-2026-05-10-0843",
+    "start_time":  "2026-05-10T08:43:49.3397801-05:00",
+    "improvement_phases":  [
+                               {
+                                   "phase":  "plan",
+                                   "completed_at":  "2026-05-10T08:45:15.0567221-05:00",
+                                   "outputs":  [
+                                                   "RALPH-PROMPT.md"
+                                               ],
+                                   "summary":  "Plan baked into RALPH-PROMPT.md (no separate PLAN.md needed for requirements-driven mode). Wave 1 = P1; Wave 2 = P2/P3/P4/P5 parallel."
+                               }
+                           ],
+    "requirements":  "round-1-leftover-backlog",
+    "parent_run":  "improve-2026-05-09-2329",
+    "max_hours":  6,
+    "run_type":  "improve",
+    "blocked_tasks":  [
+
+                      ],
+    "sandbox_root":  "C:\\Users\\jerem\\Projects\\obsidian-skills",
+    "auto_mode":  false,
+    "reference_path":  null,
+    "phase":  "execute",
+    "scope":  "public-repo-only"
+}

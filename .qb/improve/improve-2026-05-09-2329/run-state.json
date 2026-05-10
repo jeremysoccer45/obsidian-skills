@@ -1,0 +1,76 @@
+﻿{
+    "improvement_phases":  [
+                               {
+                                   "phase":  "analyze",
+                                   "completed_at":  "2026-05-09T23:37:57.9311746-05:00",
+                                   "outputs":  [
+                                                   "analysis/gaps.md",
+                                                   "analysis/reference-deltas.md"
+                                               ],
+                                   "summary":  "gap-analyst: 4H/7M/6L gaps; comparator: 5H/3M/3L deltas, killer insight = hot-cache wiki pattern"
+                               },
+                               {
+                                   "phase":  "prioritize",
+                                   "completed_at":  "2026-05-10T08:17:46.2510399-05:00",
+                                   "outputs":  [
+                                                   "analysis/skeptic-critique.md",
+                                                   "analysis/BACKLOG.md"
+                                               ],
+                                   "summary":  "REPLANNING: scope locked to public-repo-only. Pragmatist shipped 7-item backlog (~4h) with hot-cache demoted to docs per skeptic risks."
+                               },
+                               {
+                                   "phase":  "plan",
+                                   "completed_at":  "2026-05-10T08:17:46.2560435-05:00",
+                                   "outputs":  [
+                                                   "PLAN.md"
+                                               ],
+                                   "summary":  "Wave-based: W1=P1, W2=P2/P4/P5 parallel, W3=P3/P6/P7 parallel. Atomic commits per phase. 3-retry limit per phase."
+                               },
+                               {
+                                   "phase":  "execute",
+                                   "completed_at":  "2026-05-10T08:27:55.1320687-05:00",
+                                   "outputs":  [
+                                                   "docs/SKILL_SCHEMA.md",
+                                                   "tools/validate_skill.py",
+                                                   ".github/workflows/validate-skills.yml",
+                                                   "README.md (modified)",
+                                                   "references/llm-wiki-pattern.md",
+                                                   "docs/WORKFLOWS.md",
+                                                   "skills/obsidian-bases/references/FORMULA_COOKBOOK.md"
+                                               ],
+                                   "summary":  "All 7 phases PASSED validators; 7 atomic commits. Wave 1: P1. Wave 2 (parallel): P2/P4/P5. Wave 3 (parallel): P3/P6/P7. Zero blocked tasks."
+                               },
+                               {
+                                   "phase":  "wrap",
+                                   "completed_at":  "2026-05-10T08:29:10.8989018-05:00",
+                                   "outputs":  [
+                                                   "IMPROVEMENT-MORNING.md"
+                                               ],
+                                   "summary":  "Wrap report committed. Run terminating with QB_IMPROVE_COMPLETE signal."
+                               }
+                           ],
+    "run_type":  "improve",
+    "blocked_tasks":  [
+
+                      ],
+    "sandbox_root":  "C:\\Users\\jerem\\Projects\\obsidian-skills",
+    "max_hours":  6,
+    "phase":  "complete",
+    "auto_mode":  false,
+    "run_id":  "improve-2026-05-09-2329",
+    "start_time":  "2026-05-09T23:29:41.5598812-05:00",
+    "requirements":  null,
+    "mode":  "analytically-useful + reference-comparison",
+    "reference_path":  ".qb/improve/improve-2026-05-09-2329/reference/claude-obsidian",
+    "reference_url":  "https://github.com/AgriciDaniel/claude-obsidian",
+    "reference_pattern":  "Karpathy LLM Wiki",
+    "replanning":  {
+                       "resolved_at":  "2026-05-10T08:13:57.2087443-05:00",
+                       "blocking_question":  "Which surface to improve: public repo / private skills / vault / hybrid?",
+                       "reason":  "Skeptic critique revealed scope conflation: gap-analyst treated obsidian-skills public repo, ~/.claude/skills/ private skills, and the vault as one project. Many proposed gaps already exist as private skills. Hot-cache pattern conflicts with existing SessionStart hook + /handoff.",
+                       "triggered_at":  "2026-05-09T23:40:47.6889913-05:00",
+                       "decision":  "Public obsidian-skills repo only. Filter all backlog items to repo scope. Skip vault- and private-skill-specific work. Adopt Karpathy hot-cache as a new public skill if broadly useful."
+                   },
+    "scope":  "public-repo-only",
+    "completed_at":  "2026-05-10T08:29:10.9029066-05:00"
+}
