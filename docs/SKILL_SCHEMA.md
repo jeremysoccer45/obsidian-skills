@@ -33,7 +33,8 @@ None of the five existing skills currently set these. They are recommended for f
 ### `version` (string)
 
 - **Type**: semver string (`MAJOR.MINOR.PATCH`)
-- **Example**: `1.0.0`
+- **Example**: `0.1.0`
+- **Convention**: New skills SHOULD start at `0.1.0` — the `0.x.y` prefix signals "early, public API may still shift" while still allowing semver discipline (patch for fixes, minor for backward-compatible additions). Promote to `1.0.0` only when the skill's invocation contract is intentionally stable.
 - **Why it matters**: Lets the loader detect breaking changes and lets users pin a known-good revision when a skill's behavior changes.
 
 ### `tags` (list of strings)
@@ -51,7 +52,7 @@ Copy-paste this block into a new `SKILL.md`:
 name: my-skill-name
 description: One sentence on what the skill does. One sentence on when the agent should invoke it. End with a period.
 license: MIT
-version: 1.0.0
+version: 0.1.0
 tags: [obsidian, example]
 ---
 ```
@@ -64,7 +65,7 @@ A future phase will ship `tools/validate_skill.py` that walks every `skills/*/SK
 
 ## Compliance reference — current skills
 
-All five skills satisfy the **required** fields. None set the **recommended** fields yet.
+All five skills satisfy the **required** fields and (since round 2 of QB-IMPROVE) all five also set the **recommended** fields: `license: MIT`, `version: 0.1.0`, and per-skill `tags`.
 
 - **`defuddle`** — `name: defuddle` matches folder; description explains the wrapper purpose and the concrete trigger ("when the user provides a URL"), including a clear negative trigger for `.md` URLs.
 - **`obsidian-cli`** — `name: obsidian-cli`; description is the longest in the catalog (~470 chars), covering both the read/write surface area and the plugin-development surface, with explicit invocation cues.

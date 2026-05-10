@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.tox/
+*.egg-info/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# QB-IMPROVE — reference clones embed their own .git and shouldn't be
+# tracked in this repo. The QB analysis artifacts (gaps.md, BACKLOG.md,
+# RALPH-PROMPT.md, draft PR bodies) ARE tracked for traceability.
+.qb/improve/*/reference/
